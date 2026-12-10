@@ -308,7 +308,7 @@ fbq('track','PageView');
         function send(partial){var message=buildMessage(partial)+(partial?'\n\nPrefiro completar as informações pelo WhatsApp.':'\n\nGostaria de receber uma proposta personalizada.');window.location.href='https://wa.me/5531999119336?text='+encodeURIComponent(message);}
 
         // Integração progressiva: substituir pela URL de produção do Webhook n8n.
-        const LEADS_WEBHOOK = 'COLE_A_URL_DO_WEBHOOK_AQUI';
+        const LEADS_WEBHOOK = 'https://n8n-n8n.wvkny4.easypanel.host/webhook/rilumine-leads';
         const leadId = window.crypto && crypto.randomUUID ? crypto.randomUUID() : 'ril-'+Date.now()+'-'+Math.random().toString(36).slice(2);
         const createdAt = new Date().toISOString();
         const params = new URLSearchParams(location.search);
